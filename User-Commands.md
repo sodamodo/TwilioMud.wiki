@@ -1,0 +1,1 @@
+go, move, help, exit, look, touch, say, take, drop, inventory, use
